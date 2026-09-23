@@ -8,6 +8,5 @@
   * [[ADR-002]]
 
 ---
-### 📚 Repositório Legado
-* [📦 Repo Antigo (Python)](https://github.com/llwkascarvalho/wonder-app)
+### 📚 Projeto Legado
 * [📖 Wiki Antiga (Python/FastAPI)](https://github.com/llwkascarvalho/wonder-app/wiki)
