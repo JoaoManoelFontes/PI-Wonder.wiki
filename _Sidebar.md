@@ -3,8 +3,8 @@
 * [[Plano-de-Migracao|Plano de Migração]]
 
 ### 🏛️ Decisões (ADRs)
-  * [[ADR-001]]
-  * [[ADR-002]]
+  * [[ADR-001|ADR‐001]]
+  * [[ADR-002|ADR‐002]]
 
 ---
 ### 📚 Projeto Legado
