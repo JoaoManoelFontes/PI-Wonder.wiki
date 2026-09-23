@@ -1,9 +1,13 @@
-### 📌 Documentação Atual (PI III)
+### 📌 Documentação Atual
 * [[Home]]
-* [[ADRs|Decisões Arquiteturais (ADRs)]]
 * [[Plano-de-Migracao|Plano de Migração]]
 * [[Plano-de-Testes|Plano de Testes]]
 
+### 🏛️ Decisões (ADRs)
+  * [[ADR-001]]
+  * [[ADR-002]]
+
 ---
-### 📚 Legado
-* [📦 Repositório Antigo](https://github.com/llwkascarvalho/wonder-app)
+### 📚 Repositório Legado
+* [📦 Repo Antigo (Python)](https://github.com/llwkascarvalho/wonder-app)
+* [📖 Wiki Antiga (Python/FastAPI)](https://github.com/llwkascarvalho/wonder-app/wiki)
