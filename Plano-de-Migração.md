@@ -1,7 +1,3 @@
-# Plano migração
-
-# Plano migração PI III
-
 ## 1. Objetivo do Documento
 
 Este documento resume o que precisa mudar para migrar o Wonder do backend antigo em Python/FastAPI para Java/Spring Boot, sem quebrar o app mobile.
