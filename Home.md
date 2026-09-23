@@ -14,11 +14,10 @@ Mapeamento completo da transição do backend Python para Java/Spring Boot:
 * **Cronograma em Fases:** Do setup básico (F1) até a limpeza final (F8).
 * **Segurança & Integração:** Login Keycloak via PKCE no mobile e `/auth/me` com ID numérico local.
 
-#### 2. [[Plano-de-Testes|Plano de Testes]]
+#### 2. [🧪 Plano de Testes (Google Drive)](https://1drv.ms/x/c/657ac4df7a6cb9fc/IQAXO6KlLZ-jTYoRPTilrd_hAT9IFE98F_VEdwRbhL4qVAY?e=HUYJg6)
 Estratégia e métricas de qualidade para o novo backend corporativo:
 * **Escopo:** Mapeamento do que está dentro e fora do escopo de testes nesta versão.
-* **Pirâmide de Testes:** Proporção de testes unitários (JUnit + Mockito), integração (Testcontainers) e E2E (Playwright).
-* **Carga e Resiliência:** Testes de estresse via k6 no *Export Worker*.
+* **Pirâmide de Testes:** Proporção de testes unitários (JUnit + Mockito), integração (Testcontainers), E2E (Playwright) e carga (K6_.
 
 ---
 
