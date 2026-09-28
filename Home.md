@@ -54,6 +54,7 @@ Estratégia e planejamento da qualidade para o novo backend corporativo:
 
 * **[[ADR-001|ADR‐001]]**: Manter a solução existente do Wonder App e migrar sua stack para Java/Spring Boot.
 * **[[ADR-002|ADR‐002]]**: Adotar arquitetura Maven Multi-Module (Core, Notification Service e Export Worker).
+* **[[ADR-003|ADR‐003]]**: Escolher descentralizar o fluxo de cadastro e autenticação utilizando Keycloak.
 
 ---
 
