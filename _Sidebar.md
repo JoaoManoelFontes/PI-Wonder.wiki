@@ -1,6 +1,7 @@
 ### 📌 Documentação Atual
 * [[Home]]
 * [[Plano-de-Migracao|Plano de Migração]]
+* [[Modelo de Dados]]
 
 ### 🏛️ Decisões (ADRs)
   * [[ADR-001|ADR‐001]]
